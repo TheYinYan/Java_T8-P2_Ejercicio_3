@@ -7,7 +7,7 @@ public class App {
 
         for (int i = 0; i < 4; i++) {
             for (int j = 0; j < 5; j++) {
-                num[i][j] = (int)(Math.random()*900)+100;
+                num[i][j] = (int)(Math.random()*900+100);
                 sumaFila[i] += num[i][j];
                 sumaCol[j] += num[i][j];
             }
